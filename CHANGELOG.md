@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 Unreleased section should follow [Release Toolkit](https://github.com/newrelic/release-toolkit#render-markdown-and-update-markdown)
 ## Unreleased
 
+## v2.12.2 - 2026-12-11
+
+### ⛓️ Dependencies
+- Updated github.com/hashicorp/consul/api to v1.35.1
+- Updated golang patch version to v1.27.5
+
 ## v2.12.1 - 2026-11-19
 
 ### ⛓️ Dependencies
